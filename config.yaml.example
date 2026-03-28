@@ -1,0 +1,14 @@
+﻿sources:
+  - reddit
+  - x
+  - google_community
+keywords:
+  - google business profile suspended
+  - fake google support call
+  - business listing scam
+  - ownership conflict
+  - fake reviews
+limit: 100
+min_score: 50
+output: ./exports/clients.xlsx
+with_summary: true

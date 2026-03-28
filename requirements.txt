@@ -1,0 +1,9 @@
+typer>=0.15.2
+pydantic>=2.10.6
+PyYAML>=6.0.2
+playwright>=1.51.0
+pandas>=2.2.3
+openpyxl>=3.1.5
+python-dateutil>=2.9.0.post0
+rapidfuzz>=3.12.2
+pytest>=8.3.5

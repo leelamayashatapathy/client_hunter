@@ -1,0 +1,29 @@
+[
+  {
+    "source": "reddit",
+    "source_url": "https://www.reddit.com/r/GoogleMyBusiness/comments/abc123/google_business_profile_suspended/",
+    "title": "My business listing got suspended and I am losing calls",
+    "body": "My business named Apex Collision in Austin, TX was suspended after a fake Google support call. Please help. Website is apexcollision.com and phone is +1 (512) 555-0142.",
+    "author_name": "u/apexowner",
+    "created_at_source": "2026-03-20T12:00:00Z",
+    "keyword": "google business profile suspended"
+  },
+  {
+    "source": "google_community",
+    "source_url": "https://support.google.com/business/thread/987654321/ownership-conflict-on-my-listing",
+    "title": "Ownership conflict on my listing",
+    "body": "Our business Green Leaf Dental in Seattle, WA has an ownership conflict and verification failure. We have lost leads and need help quickly.",
+    "author_name": "GreenLeafDental",
+    "created_at_source": "2026-03-18T09:30:00Z",
+    "keyword": "ownership conflict"
+  },
+  {
+    "source": "x",
+    "source_url": "https://x.com/localbizhelp/status/1234567890",
+    "title": "Fake reviews hitting my business",
+    "body": "My business has fake reviews and a duplicate listing. This is hurting revenue in Denver, CO. Reach me at help@craftplumbing.com.",
+    "author_name": "Craft Plumbing",
+    "created_at_source": "2026-03-17T18:10:00Z",
+    "keyword": "fake reviews"
+  }
+]
